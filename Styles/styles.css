@@ -175,3 +175,43 @@ footer{
     grid-column: 3/4;
     grid-row: 1/4;
 }
+
+#ice_grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.ice_card{
+  border: 10px solid #005eb8;
+  background: white;
+  width: 300px;
+  height: 500px;
+  text-align: center;
+}
+
+.ice_image{
+  width: 300px;
+  height: 300px;
+}
+
+.card_link{
+  text-decoration: none;
+  color: inherit;
+}
+
+#prophet_card{
+  grid-column: 1/2;
+}
+
+#favdevo{
+  grid-column: 2/3;
+}
+
+#red{
+  background: red;
+}
+
+#empty_space{
+  height: 30px;
+}
